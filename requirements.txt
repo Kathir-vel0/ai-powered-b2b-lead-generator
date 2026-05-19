@@ -1,0 +1,7 @@
+streamlit
+requests
+beautifulsoup4
+python-dotenv
+pandas
+duckduckgo-search
+openai
